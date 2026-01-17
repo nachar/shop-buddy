@@ -39,7 +39,7 @@
             rel="noopener"
         >
           <v-img
-              src="/shopBuddyLogo.png"
+              src="https://nachar.github.io/shop-buddy/shopBuddyLogo.png"
               alt="Shop Buddy app preview"
               max-width="360"
               aspect-ratio="9/19"
