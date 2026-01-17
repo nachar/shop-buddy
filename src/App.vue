@@ -1,10 +1,9 @@
 <script setup>
+import Home from "@/components/Home.vue";
 </script>
 
 <template>
-  <v-btn>
-    Button
-  </v-btn>
+  <Home/>
 </template>
 
 <style scoped>

@@ -10,6 +10,16 @@ import * as directives from 'vuetify/directives'
 const vuetify = createVuetify({
     components,
     directives,
+    theme: {
+        defaultTheme: 'light',
+        themes: {
+            light: {
+                colors: {
+                    shopBuddyPurple: '#6b4eff',
+                },
+            },
+        },
+    },
 })
 
 createApp(App).use(vuetify).mount('#app')
